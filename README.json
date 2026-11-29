@@ -189,7 +189,7 @@
                 "open_issues": 175,
                 "owner": "clasp-developers",
                 "repo": "clasp",
-                "stars": 2797,
+                "stars": 2796,
                 "topics": [
                   "common-lisp",
                   "compiler",
@@ -210,11 +210,11 @@
                 "id": 401459573,
                 "language": "Common Lisp",
                 "license": "MIT",
-                "last_commit": "2026-11-24T17:21:17Z",
-                "open_issues": 160,
+                "last_commit": "2026-11-28T20:44:44Z",
+                "open_issues": 159,
                 "owner": "coalton-lang",
                 "repo": "coalton",
-                "stars": 1797,
+                "stars": 1798,
                 "topics": [
                   "common-lisp",
                   "functional-programming",
@@ -278,7 +278,7 @@
                 "open_issues": 21,
                 "owner": "JeffBezanson",
                 "repo": "femtolisp",
-                "stars": 1725,
+                "stars": 1726,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -439,7 +439,7 @@
                 "id": 91280053,
                 "language": "C",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-07T14:53:53Z",
+                "last_commit": "2026-11-29T00:40:10Z",
                 "open_issues": 0,
                 "owner": "Toccata-Lang",
                 "repo": "toccata",
@@ -598,7 +598,7 @@
                 "open_issues": 8,
                 "owner": "glycerine",
                 "repo": "zygomys",
-                "stars": 1794,
+                "stars": 1796,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -615,8 +615,8 @@
                 "id": 340518175,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-27T06:05:27Z",
-                "open_issues": 177,
+                "last_commit": "2026-11-28T22:20:40Z",
+                "open_issues": 181,
                 "owner": "nooga",
                 "repo": "let-go",
                 "stars": 585,
@@ -782,7 +782,7 @@
                 "language": "Racket",
                 "license": "MIT",
                 "last_commit": "2026-02-18T16:57:13Z",
-                "open_issues": 80,
+                "open_issues": 83,
                 "owner": "racketscript",
                 "repo": "racketscript",
                 "stars": 739,
@@ -963,7 +963,7 @@
                 "open_issues": 19,
                 "owner": "programming-nu",
                 "repo": "nu",
-                "stars": 2187,
+                "stars": 2186,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -1716,7 +1716,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:18:32.642Z",
+    "last_updated": "2026-11-29T03:19:10.112Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Lisp-flavored programming languages",
