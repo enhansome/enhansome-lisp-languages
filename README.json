@@ -21,7 +21,7 @@
                 "open_issues": 61,
                 "owner": "kanaka",
                 "repo": "mal",
-                "stars": 10777,
+                "stars": 10780,
                 "topics": [
                   "bash",
                   "c",
@@ -185,11 +185,11 @@
                 "id": 19966916,
                 "language": "Common Lisp",
                 "license": null,
-                "last_commit": "2026-12-01T05:46:32Z",
-                "open_issues": 175,
+                "last_commit": "2026-12-02T15:35:42Z",
+                "open_issues": 176,
                 "owner": "clasp-developers",
                 "repo": "clasp",
-                "stars": 2796,
+                "stars": 2797,
                 "topics": [
                   "common-lisp",
                   "compiler",
@@ -210,11 +210,11 @@
                 "id": 401459573,
                 "language": "Common Lisp",
                 "license": "MIT",
-                "last_commit": "2026-11-29T22:34:42Z",
+                "last_commit": "2026-12-02T17:51:23Z",
                 "open_issues": 158,
                 "owner": "coalton-lang",
                 "repo": "coalton",
-                "stars": 1799,
+                "stars": 1800,
                 "topics": [
                   "common-lisp",
                   "functional-programming",
@@ -246,7 +246,7 @@
                 "open_issues": 148,
                 "owner": "carp-lang",
                 "repo": "Carp",
-                "stars": 6117,
+                "stars": 6120,
                 "topics": [
                   "functional",
                   "functional-programming",
@@ -295,7 +295,7 @@
                 "id": 1286914,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-30T23:45:18Z",
+                "last_commit": "2026-12-02T06:40:50Z",
                 "open_issues": 19,
                 "owner": "digego",
                 "repo": "extempore",
@@ -341,7 +341,7 @@
                 "open_issues": 26,
                 "owner": "kiselgra",
                 "repo": "c-mera",
-                "stars": 454,
+                "stars": 455,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -530,7 +530,7 @@
                 "open_issues": 128,
                 "owner": "Tensegritics",
                 "repo": "ClojureDart",
-                "stars": 1656,
+                "stars": 1657,
                 "topics": [
                   "clojure",
                   "dart",
@@ -615,11 +615,11 @@
                 "id": 340518175,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T19:24:31Z",
+                "last_commit": "2026-12-02T15:12:02Z",
                 "open_issues": 185,
                 "owner": "nooga",
                 "repo": "let-go",
-                "stars": 585,
+                "stars": 586,
                 "topics": [
                   "clojure",
                   "compiler",
@@ -760,7 +760,7 @@
                 "open_issues": 18,
                 "owner": "squint-cljs",
                 "repo": "squint",
-                "stars": 938,
+                "stars": 939,
                 "topics": [
                   "clojure",
                   "clojurescript",
@@ -858,7 +858,7 @@
                 "open_issues": 4,
                 "owner": "cxxxr",
                 "repo": "valtan",
-                "stars": 275,
+                "stars": 276,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -1196,7 +1196,7 @@
                 "open_issues": 96,
                 "owner": "mattwparas",
                 "repo": "steel",
-                "stars": 2664,
+                "stars": 2667,
                 "topics": [
                   "contracts",
                   "lisp",
@@ -1716,7 +1716,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:15:13.389Z",
+    "last_updated": "2026-12-02T17:52:53.469Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Lisp-flavored programming languages",
