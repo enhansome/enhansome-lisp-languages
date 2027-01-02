@@ -68,10 +68,10 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 
 ### Multi Lang
 
-* [Mal](https://github.com/kanaka/mal) ⭐ 10,780 | 🐛 61 | 🌐 Assembly | 📅 2025-10-22 is an educational lisp with implementations in dozens of languages. It is a great resource for learning about lisp implementation.
-* [Lux](https://github.com/LuxLang/lux) ⭐ 1,750 | 🐛 0 | 🌐 Emacs Lisp | 📅 2026-11-16 \[Type-B] functional, statically-typed Lisp that will run on several platforms
-* [Wax](https://github.com/LingDong-/wax) ⭐ 858 | 🐛 15 | 🌐 C | 📅 2025-03-03 \[Type-A] tiny programming language, strongly statically typed, manual memory management, transpiles to C, C++, Java, TypeScript, Python, C#, Swift, Lua and WebAssembly
-* [Ribbit](https://github.com/udem-dlteam/ribbit) ⭐ 577 | 🐛 24 | 🌐 Scheme | 📅 2026-11-17 \[Type-S] small and portable Scheme implementation (R4RS, 4 KB footprint), AOT and incremental compilers, targets C, JavaScript, Python and Scheme
+* [Mal](https://github.com/kanaka/mal) ⭐ 10,802 | 🐛 62 | 🌐 Assembly | 📅 2025-10-22 is an educational lisp with implementations in dozens of languages. It is a great resource for learning about lisp implementation.
+* [Lux](https://github.com/LuxLang/lux) ⭐ 1,754 | 🐛 0 | 🌐 Emacs Lisp | 📅 2026-12-04 \[Type-B] functional, statically-typed Lisp that will run on several platforms
+* [Wax](https://github.com/LingDong-/wax) ⭐ 856 | 🐛 15 | 🌐 C | 📅 2025-03-03 \[Type-A] tiny programming language, strongly statically typed, manual memory management, transpiles to C, C++, Java, TypeScript, Python, C#, Swift, Lua and WebAssembly
+* [Ribbit](https://github.com/udem-dlteam/ribbit) ⭐ 579 | 🐛 24 | 🌐 Scheme | 📅 2026-11-17 \[Type-S] small and portable Scheme implementation (R4RS, 4 KB footprint), AOT and incremental compilers, targets C, JavaScript, Python and Scheme
 * [Zick Standard Lisp](https://github.com/zick/ZickStandardLisp) ⭐ 56 | 🐛 2 | 🌐 Common Lisp | 📅 2021-03-14 minimal lisp with 42 implementations
 * [Bigloo](https://www-sop.inria.fr/mimosa/fp/Bigloo/) \[Type-S] compiles into native binaries, interop with C, JVM, .NET
 * [STELLA](https://www.isi.edu/isd/LOOM/Stella/index.html) - strongly typed, object-oriented, compiles down to Common Lisp, C++, or Java
@@ -79,8 +79,8 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 
 ### Common Lisp
 
-* [Clasp](https://github.com/clasp-developers/clasp) ⭐ 2,797 | 🐛 176 | 🌐 Common Lisp | 📅 2026-12-02 \[Type-L] compiled using LLVM, seamless integration with existing libraries
-* [Coalton](https://github.com/coalton-lang/coalton) ⭐ 1,800 | 🐛 158 | 🌐 Common Lisp | 📅 2026-12-02 \[Type-L] efficient, statically typed functional programming language that supercharges Common Lisp
+* [Clasp](https://github.com/clasp-developers/clasp) ⭐ 2,801 | 🐛 179 | 🌐 Common Lisp | 📅 2026-12-15 \[Type-L] compiled using LLVM, seamless integration with existing libraries
+* [Coalton](https://github.com/coalton-lang/coalton) ⭐ 1,822 | 🐛 157 | 🌐 Common Lisp | 📅 2027-01-01 \[Type-L] efficient, statically typed functional programming language that supercharges Common Lisp
 * [SBCL](http://www.sbcl.org) \[Type-L] high performance native code compiler, native threading support, type inference engine
 * [CLISP](https://clisp.sourceforge.io/) \[Type-L] uses bytecode compiler, easily portable
 * [Clozure CL](https://ccl.clozure.com/) \[Type-L] fast compilation speed, native threads, precise generational compacting garbage collector, convenient foreign-function interface
@@ -100,15 +100,15 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 
 ### C/C++
 
-* [Carp](https://github.com/carp-lang/Carp) ⭐ 6,120 | 🐛 148 | 🌐 Haskell | 📅 2026-11-04 \[Type-B] statically typed, no GC (Rust-like borrow checking)
-* [FemtoLisp](https://github.com/JeffBezanson/femtolisp) ⭐ 1,726 | 🐛 21 | 🌐 Scheme | 📅 2020-02-26 \[Type-S] scheme-like lisp, powers the compiler of the Julia language
-* [Extempore](https://github.com/digego/extempore) ⭐ 1,468 | 🐛 19 | 🌐 C | 📅 2026-12-02 \[Type-S] designed for live coding and music performances, temporal scheduling based on audio card sample rate
-* [Dale](https://github.com/tomhrr/dale) ⭐ 1,051 | 🐛 28 | 🌐 C++ | 📅 2025-04-20 \[Type-B] Lisp-flavoured C with additional features, no GC, LLVM backend
-* [C-Mera](https://github.com/kiselgra/c-mera) ⭐ 455 | 🐛 26 | 🌐 Common Lisp | 📅 2026-03-07 \[Type-A] also includes extensions to generate code to run on CUDA, GLSL
+* [Carp](https://github.com/carp-lang/Carp) ⭐ 6,142 | 🐛 176 | 🌐 Haskell | 📅 2026-12-21 \[Type-B] statically typed, no GC (Rust-like borrow checking)
+* [FemtoLisp](https://github.com/JeffBezanson/femtolisp) ⭐ 1,725 | 🐛 21 | 🌐 Scheme | 📅 2020-02-26 \[Type-S] scheme-like lisp, powers the compiler of the Julia language
+* [Extempore](https://github.com/digego/extempore) ⭐ 1,469 | 🐛 19 | 🌐 C | 📅 2027-01-01 \[Type-S] designed for live coding and music performances, temporal scheduling based on audio card sample rate
+* [Dale](https://github.com/tomhrr/dale) ⭐ 1,052 | 🐛 28 | 🌐 C++ | 📅 2025-04-20 \[Type-B] Lisp-flavoured C with additional features, no GC, LLVM backend
+* [C-Mera](https://github.com/kiselgra/c-mera) ⭐ 461 | 🐛 26 | 🌐 Common Lisp | 📅 2026-03-07 \[Type-A] also includes extensions to generate code to run on CUDA, GLSL
 * [Liz](https://github.com/dundalek/liz) ⭐ 293 | 🐛 0 | 🌐 Clojure | 📅 2021-10-02 \[Type-A] written as EDN, compiles to Zig, customizable memory allocators, native binaries for many architectures
-* [jo\_clojure](https://github.com/Zelex/jo_clojure) ⭐ 154 | 🐛 1 | 🌐 C++ | 📅 2025-04-26 \[Type-C] Fast Embeddable Clojure in C/C++, including persistent datastructures and STM
+* [jo\_clojure](https://github.com/Zelex/jo_clojure) ⭐ 154 | 🐛 2 | 🌐 C++ | 📅 2025-04-26 \[Type-C] Fast Embeddable Clojure in C/C++, including persistent datastructures and STM
 * [Lcc](https://github.com/saman-pasha/lcc) ⚠️ Archived \[Type-A] Lisp-like syntax for writing C
-* [Toccata](https://github.com/Toccata-Lang/toccata) ⭐ 10 | 🐛 0 | 🌐 C | 📅 2026-12-01 \[Type-C] Clojure-inspired, gradually typed, no nil values, reference counting, compiles into native binaries
+* [Toccata](https://github.com/Toccata-Lang/toccata) ⭐ 10 | 🐛 0 | 🌐 C | 📅 2027-01-01 \[Type-C] Clojure-inspired, gradually typed, no nil values, reference counting, compiles into native binaries
 * [Cakelisp](https://github.com/makuto/cakelisp) \[Type-A] performance-oriented, good for game development, compiles down to C/C++, macros and compile-time code modification
 * [Ferret](https://ferret-lang.org/) \[Type-C] aimed towards embedded systems
 * [Janet](https://janet-lang.org/) \[Type-B] embedable, large standard library, GC
@@ -120,16 +120,16 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 
 ### C\#
 
-* [Clojure CLR](https://github.com/clojure/clojure-clr) ⭐ 1,664 | 🐛 0 | 🌐 C# | 📅 2026-11-17 \[Type-C] great for game development with arcadia and unity
-* [RainLisp](https://github.com/chr1st0scli/RainLisp) ⭐ 46 | 🐛 1 | 🌐 C# | 📅 2026-08-01 \[Type-B] inspired by Scheme, interpreted, can be used as DSL integrating with .NET
+* [Clojure CLR](https://github.com/clojure/clojure-clr) ⭐ 1,668 | 🐛 0 | 🌐 C# | 📅 2027-01-01 \[Type-C] great for game development with arcadia and unity
+* [RainLisp](https://github.com/chr1st0scli/RainLisp) ⭐ 46 | 🐛 1 | 🌐 C# | 📅 2026-12-06 \[Type-B] inspired by Scheme, interpreted, can be used as DSL integrating with .NET
 
 ### Dart
 
-* [ClojureDart](https://github.com/Tensegritics/ClojureDart) ⭐ 1,657 | 🐛 128 | 🌐 Clojure | 📅 2026-11-09 \[Type-C] clojure dialect for Flutter and Dart
+* [ClojureDart](https://github.com/Tensegritics/ClojureDart) ⭐ 1,660 | 🐛 130 | 🌐 Clojure | 📅 2026-12-11 \[Type-C] clojure dialect for Flutter and Dart
 
 ### Erlang
 
-* [Clojerl](https://github.com/clojerl/clojerl) ⭐ 1,720 | 🐛 14 | 🌐 Erlang | 📅 2026-11-08 \[Type-C]
+* [Clojerl](https://github.com/clojerl/clojerl) ⭐ 1,723 | 🐛 14 | 🌐 Erlang | 📅 2026-11-08 \[Type-C]
 * [Lisp Flavored Erlang](http://lfe.io/) \[Type-A]
 
 ### Fortran
@@ -139,8 +139,8 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 
 ### Go
 
-* [Zygo](https://github.com/glycerine/zygomys) ⭐ 1,796 | 🐛 8 | 🌐 Go | 📅 2026-10-13 \[Type-B] embedable, call into native Go using reflection, optional infix syntax
-* [let-go](https://github.com/nooga/let-go) ⭐ 586 | 🐛 185 | 🌐 Go | 📅 2026-12-02 \[Type-C] compiler, bytecode VM, Go interop, small footprint, fast booting
+* [Zygo](https://github.com/glycerine/zygomys) ⭐ 1,799 | 🐛 8 | 🌐 Go | 📅 2026-10-13 \[Type-B] embedable, call into native Go using reflection, optional infix syntax
+* [let-go](https://github.com/nooga/let-go) ⭐ 592 | 🐛 183 | 🌐 Go | 📅 2027-01-01 \[Type-C] compiler, bytecode VM, Go interop, small footprint, fast booting
 * [ZYLISP](https://github.com/zylisp/zylisp) ⚠️ Archived \[Type-A] simple Lisp that compiles to Go (source or bytecode)
 * [Joker](https://joker-lang.org/) \[Type-C] interpreter, linter, great for scripting, Go interop is very limited
 * [Slick](https://github.com/pcostanza/slick) \[Type-L]  Lisp/Scheme-style s-expression surface syntax for the Go programming language
@@ -148,7 +148,7 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 ### Java
 
 * [Armed Bear Clojure](https://github.com/lsevero/abclj) ⭐ 94 | 🐛 4 | 🌐 Clojure | 📅 2021-04-27 \[Type-C+L] Common Lisp embedded in Clojure via ABCL
-* [Venice](https://github.com/jlangch/venice) ⭐ 47 | 🐛 0 | 🌐 Java | 📅 2026-11-30 \[Type-C] Clojure-inspired, sandboxed, Java interop, 800+ builtin functions
+* [Venice](https://github.com/jlangch/venice) ⭐ 46 | 🐛 0 | 🌐 Java | 📅 2027-01-01 \[Type-C] Clojure-inspired, sandboxed, Java interop, 800+ builtin functions
 * [ABCL](https://common-lisp.net/project/armedbear/) \[Type-L] CL interpreter and compiler, embedable using Java scripting API (JSR-223)
 * [Clojure](https://clojure.org/) \[Type-C]
 * [Kawa](https://www.gnu.org/software/kawa/) \[Type-S] scheme implementation (R7RS)
@@ -157,11 +157,11 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 ### JavaScript
 
 * [Wisp](https://github.com/Gozala/wisp) ⭐ 985 | 🐛 59 | 🌐 wisp | 📅 2021-02-07 \[Type-C] Clojure-like, has protocols, no persistent data structures
-* [Squint](https://github.com/squint-cljs/squint) ⭐ 939 | 🐛 18 | 🌐 Clojure | 📅 2026-11-30 \[Type-C] Squint is a light-weight dialect of ClojureScript with a compiler and standard library
-* [RacketScript](https://github.com/racketscript/racketscript) ⭐ 739 | 🐛 83 | 🌐 Racket | 📅 2026-02-18 \[Type-S] Racket to JavaScript compiler, interop with both Racket and JS ecosystem
+* [Squint](https://github.com/squint-cljs/squint) ⭐ 938 | 🐛 16 | 🌐 Clojure | 📅 2026-12-22 \[Type-C] Squint is a light-weight dialect of ClojureScript with a compiler and standard library
+* [RacketScript](https://github.com/racketscript/racketscript) ⭐ 741 | 🐛 83 | 🌐 Racket | 📅 2026-02-18 \[Type-S] Racket to JavaScript compiler, interop with both Racket and JS ecosystem
 * [Lumen](https://github.com/sctb/lumen) ⭐ 570 | 🐛 31 | 🌐 JavaScript | 📅 2024-10-18 \[Type-A] self-hosted Lisp for Lua and JavaScript, uses arrays as first-class datastructures
-* [eslisp](https://github.com/anko/eslisp) ⭐ 539 | 🐛 21 | 🌐 LiveScript | 📅 2026-05-28 \[Type-A] S-expression syntax for ECMAScript/JavaScript, Lisp-like macros
-* [Valtan](https://github.com/cxxxr/valtan) ⭐ 276 | 🐛 4 | 🌐 Common Lisp | 📅 2026-11-12 \[Type-L] Common Lisp to JavaScript compiler
+* [eslisp](https://github.com/anko/eslisp) ⭐ 540 | 🐛 21 | 🌐 LiveScript | 📅 2026-05-28 \[Type-A] S-expression syntax for ECMAScript/JavaScript, Lisp-like macros
+* [Valtan](https://github.com/cxxxr/valtan) ⭐ 278 | 🐛 4 | 🌐 Common Lisp | 📅 2026-11-12 \[Type-L] Common Lisp to JavaScript compiler
 * [JSLisp](https://www.jslisp.org) ([source](https://github.com/6502/JSLisp) ⭐ 43 | 🐛 0 | 🌐 Common Lisp | 📅 2024-08-17) \[Type-L] Lisp-2, similar to Common Lisp, includes GUI library and IDE
 * [BiwaScheme](https://www.biwascheme.org/) \[Type-S] compact Scheme written in JavaScript, integrates well with web browsers and Node
 * [ClojureScript](https://clojurescript.org/) \[Type-C]
@@ -183,12 +183,12 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 
 ### Objective-C
 
-* [nu](https://github.com/programming-nu/nu) ⭐ 2,187 | 🐛 19 | 🌐 Objective-C | 📅 2023-07-11 \[?] interpreted
+* [nu](https://github.com/programming-nu/nu) ⭐ 2,189 | 🐛 19 | 🌐 Objective-C | 📅 2023-07-11 \[?] interpreted
 * [DreamLisp](https://github.com/jsloop42/dreamlisp) ⭐ 8 | 🐛 0 | 🌐 Objective-C | 📅 2026-08-24 \[Type-B] Clojure-inspired, originally based on MAL, added modules, lazy collections
 
 ### OCaml
 
-* [Reason-Lisp](https://github.com/jaredly/myntax) ⭐ 52 | 🐛 2 | 🌐 OCaml | 📅 2019-01-26 \[Type-A] very incomplete
+* [Reason-Lisp](https://github.com/jaredly/myntax) ⭐ 53 | 🐛 2 | 🌐 OCaml | 📅 2019-01-26 \[Type-A] very incomplete
 
 ### PHP
 
@@ -196,10 +196,10 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 
 ### Python
 
-* [Hy](https://github.com/hylang/hy) ⭐ 5,449 | 🐛 10 | 🌐 Python | 📅 2026-11-27 \[Type-A] compiles to Python AST, use Python ML libraries, runs on PyPy
+* [Hy](https://github.com/hylang/hy) ⭐ 5,450 | 🐛 10 | 🌐 Python | 📅 2026-11-27 \[Type-A] compiles to Python AST, use Python ML libraries, runs on PyPy
 * [Pixie](https://github.com/pixie-lang/pixie) ⭐ 2,351 | 🐛 55 | 🌐 Python | 📅 2020-10-28 \[Type-B] Clojure inspired, written in RPython, custom GC and JIT
-* [Basilisp](https://github.com/basilisp-lang/basilisp) ⭐ 485 | 🐛 48 | 🌐 Python | 📅 2026-11-24 \[Type-C] Clojure-compatible, targeting Python3.6+
-* [Hissp](https://github.com/gilch/hissp) ⭐ 451 | 🐛 31 | 🌐 Python | 📅 2026-09-04 \[Type-A] compiles to a functional subset of Python, macro metaprogramming with Python ecosystem
+* [Basilisp](https://github.com/basilisp-lang/basilisp) ⭐ 489 | 🐛 48 | 🌐 Python | 📅 2026-12-23 \[Type-C] Clojure-compatible, targeting Python3.6+
+* [Hissp](https://github.com/gilch/hissp) ⭐ 455 | 🐛 31 | 🌐 Python | 📅 2026-09-04 \[Type-A] compiles to a functional subset of Python, macro metaprogramming with Python ecosystem
 
 ### R
 
@@ -207,7 +207,7 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 
 ### Rust
 
-* [Steel](https://github.com/mattwparas/steel) ⭐ 2,667 | 🐛 96 | 🌐 Rust | 📅 2026-11-21 \[Type-S] embedded scheme interpreter in Rust, inspired by Racket
+* [Steel](https://github.com/mattwparas/steel) ⭐ 2,690 | 🐛 106 | 🌐 Rust | 📅 2026-12-29 \[Type-S] embedded scheme interpreter in Rust, inspired by Racket
 * [Ketos](https://github.com/murarth/ketos) ⭐ 770 | 🐛 17 | 🌐 Rust | 📅 2021-05-18 \[Type-B] scripting and extension language for Rust programs, compiled to bytecode
 * [Rustly](https://github.com/timothypratley/rustly) ⭐ 168 | 🐛 0 | 🌐 Clojure | 📅 2020-03-22 \[Type-C] transpiler, only small subset of Clojure supported
 * [BLisp](https://ytakano.github.io/blisp/) \[Type-B] statically typed scripting language, type inference, algebraic data types, generics
@@ -216,7 +216,7 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 ### Shell
 
 * [Gherkin](https://github.com/alandipert/gherkin) ⚠️ Archived \[Type-B] (dormant) implemented in Bash, shell interop
-* [Fleck](https://github.com/chr15m/flk/) ⭐ 508 | 🐛 1 | 🌐 Shell | 📅 2021-12-18 \[Type-A] Clojure-like, based on [Mal](https://github.com/kanaka/mal/) ⭐ 10,780 | 🐛 61 | 🌐 Assembly | 📅 2025-10-22, packaged as single-file Bash script
+* [Fleck](https://github.com/chr15m/flk/) ⭐ 509 | 🐛 1 | 🌐 Shell | 📅 2021-12-18 \[Type-A] Clojure-like, based on [Mal](https://github.com/kanaka/mal/) ⭐ 10,802 | 🐛 62 | 🌐 Assembly | 📅 2025-10-22, packaged as single-file Bash script
 
 ### VHDL
 
@@ -225,25 +225,25 @@ Listed primarily by the language which can be used for interoperability / [FFI](
 ### WASM
 
 * [Liz](https://github.com/dundalek/liz) ⭐ 293 | 🐛 0 | 🌐 Clojure | 📅 2021-10-02 \[Type-A] general purpose programming language, supports WASM compilation target
-* [Schism](https://github.com/schism-lang/schism) ⭐ 221 | 🐛 2 | 📅 2020-06-02 \[Type-S] self-hosting compiler from a subset of R6RS Scheme to WebAssembly
-* [WebAssembly Scheme](https://github.com/PollRobots/scheme) ⭐ 181 | 🐛 109 | 🌐 WebAssembly | 📅 2023-05-02 \[Type-S] partial implementation of R7RS scheme, written using WebAssembly Text format
+* [Schism](https://github.com/schism-lang/schism) ⭐ 222 | 🐛 2 | 📅 2020-06-02 \[Type-S] self-hosting compiler from a subset of R6RS Scheme to WebAssembly
+* [WebAssembly Scheme](https://github.com/PollRobots/scheme) ⭐ 182 | 🐛 109 | 🌐 WebAssembly | 📅 2023-05-02 \[Type-S] partial implementation of R7RS scheme, written using WebAssembly Text format
 * [clj-wasm](https://github.com/roman01la/clj-wasm) ⭐ 159 | 🐛 0 | 🌐 Clojure | 📅 2019-11-24 \[Type-A] Clojure-flavored WASM's text format
 * [Arboreta WASM](https://github.com/Arboreta/arboreta-wasm) ⭐ 60 | 🐛 1 | 🌐 Common Lisp | 📅 2016-12-14 \[?] Common Lisp tooling for WebAssembly
 * [Hoot](https://gitlab.com/spritely/guile-hoot/) \[Type-S] ahead-of-time compiler for R7RS-small Scheme, aiming to support all of Guuile
 
 ## Misc
 
-* A list of more [Clojure-like languages](https://github.com/chr15m/awesome-clojure-likes) ⭐ 269 | 🐛 2 | 🌐 Shell | 📅 2026-08-12.
+* A list of more [Clojure-like languages](https://github.com/chr15m/awesome-clojure-likes) ⭐ 270 | 🐛 2 | 🌐 Shell | 📅 2026-12-29.
 * [Bel](http://paulgraham.com/bel.html) - self-hosted lisp dialect, see also markdown formatted [mirror](https://github.com/alephyud/bel) ⭐ 52 | 🐛 1 | 🌐 Common Lisp | 📅 2022-09-25
   * [Bel Clojure](https://github.com/stopachka/bel-clojure) ⭐ 48 | 🐛 1 | 🌐 Clojure | 📅 2022-09-04 - implementation in Clojure, includes continuations, Java numbers and strings, read [blog post](https://stopa.io/post/290)
-  * [Language::Bel](https://github.com/masak/bel) ⭐ 27 | 🐛 80 | 🌐 Perl | 📅 2026-01-16 - implementation of Bel in Perl 5, includes extensive test suite
-  * [Chime](https://github.com/jeremyschlatter/chime/) ⭐ 19 | 🐛 12 | 🌐 Haskell | 📅 2020-08-24 - implementation of Bel written in Haskell
+  * [Language::Bel](https://github.com/masak/bel) ⭐ 28 | 🐛 80 | 🌐 Perl | 📅 2026-01-16 - implementation of Bel in Perl 5, includes extensive test suite
+  * [Chime](https://github.com/jeremyschlatter/chime/) ⭐ 20 | 🐛 12 | 🌐 Haskell | 📅 2020-08-24 - implementation of Bel written in Haskell
   * [Babybel](https://github.com/cookrn/babybel) ⭐ 8 | 🐛 3 | 🌐 Common Lisp | 📅 2020-03-12 - Ruby implementation of Bel
   * [Bel-sml](https://github.com/niyarin/bel-sml) ⭐ 8 | 🐛 0 | 🌐 Standard ML | 📅 2021-09-11 - implementation written in Standard ML
 * [CLJSL](https://github.com/IGJoshua/cljsl) ⭐ 25 | 🐛 0 | 🌐 Clojure | 📅 2022-05-08 - subset of Clojure compiled to GLSL for GPU programming
 * See also list of languages  [implemented in Lisp](https://github.com/vindarel/list-of-languages-implemented-in-lisp) ⭐ 19 | 🐛 2 | 📅 2020-01-29.
 * Lisps for Microcontrollers
-  * [LispBM](https://github.com/svenssonjoel/lispBM) ⭐ 163 | 🐛 3 | 🌐 C | 📅 2026-11-29 (LBM) - concurrency and message passing influenced by Erlang, threads with mailbox, pattern-matching
+  * [LispBM](https://github.com/svenssonjoel/lispBM) ⭐ 168 | 🐛 3 | 🌐 C | 📅 2026-12-30 (LBM) - concurrency and message passing influenced by Erlang, threads with mailbox, pattern-matching
   * [uLisp](http://www.ulisp.com/) - fits into 2 Kbytes of RAM, embedded syntax for assembly
 * Additional "write C in Lisp" [projects](https://www.reddit.com/r/lisp/comments/e10spm/a_list_of_various_lispflavored_programming/f8n6qxa/) (most of them not ready for a prime time).
 * [Build your own lisp](http://www.buildyourownlisp.com/) - a book describing building a Lisp dialect
@@ -256,4 +256,4 @@ Anything incorrect? Is there an interested project that is missing? Open an issu
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._

@@ -18,10 +18,10 @@
                 "language": "Assembly",
                 "license": "NOASSERTION",
                 "last_commit": "2025-10-22T16:42:57Z",
-                "open_issues": 61,
+                "open_issues": 62,
                 "owner": "kanaka",
                 "repo": "mal",
-                "stars": 10780,
+                "stars": 10802,
                 "topics": [
                   "bash",
                   "c",
@@ -59,11 +59,11 @@
                 "id": 35055585,
                 "language": "Emacs Lisp",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-16T21:15:25Z",
+                "last_commit": "2026-12-04T03:53:35Z",
                 "open_issues": 0,
                 "owner": "LuxLang",
                 "repo": "lux",
-                "stars": 1750,
+                "stars": 1754,
                 "topics": [
                   "clojure",
                   "functional-languages",
@@ -99,7 +99,7 @@
                 "open_issues": 15,
                 "owner": "LingDong-",
                 "repo": "wax",
-                "stars": 858,
+                "stars": 856,
                 "topics": [
                   "c99",
                   "compiler",
@@ -127,7 +127,7 @@
                 "open_issues": 24,
                 "owner": "udem-dlteam",
                 "repo": "ribbit",
-                "stars": 577,
+                "stars": 579,
                 "topics": [
                   "compiler",
                   "embeddable-language",
@@ -185,11 +185,11 @@
                 "id": 19966916,
                 "language": "Common Lisp",
                 "license": null,
-                "last_commit": "2026-12-02T15:35:42Z",
-                "open_issues": 176,
+                "last_commit": "2026-12-15T19:12:40Z",
+                "open_issues": 179,
                 "owner": "clasp-developers",
                 "repo": "clasp",
-                "stars": 2797,
+                "stars": 2801,
                 "topics": [
                   "common-lisp",
                   "compiler",
@@ -210,11 +210,11 @@
                 "id": 401459573,
                 "language": "Common Lisp",
                 "license": "MIT",
-                "last_commit": "2026-12-02T17:51:23Z",
-                "open_issues": 158,
+                "last_commit": "2027-01-01T21:40:51Z",
+                "open_issues": 157,
                 "owner": "coalton-lang",
                 "repo": "coalton",
-                "stars": 1800,
+                "stars": 1822,
                 "topics": [
                   "common-lisp",
                   "functional-programming",
@@ -242,11 +242,11 @@
                 "id": 49426320,
                 "language": "Haskell",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-04T12:50:50Z",
-                "open_issues": 148,
+                "last_commit": "2026-12-21T11:47:15Z",
+                "open_issues": 176,
                 "owner": "carp-lang",
                 "repo": "Carp",
-                "stars": 6120,
+                "stars": 6142,
                 "topics": [
                   "functional",
                   "functional-programming",
@@ -278,7 +278,7 @@
                 "open_issues": 21,
                 "owner": "JeffBezanson",
                 "repo": "femtolisp",
-                "stars": 1726,
+                "stars": 1725,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -294,12 +294,12 @@
                 "homepage": null,
                 "id": 1286914,
                 "language": "C",
-                "license": null,
-                "last_commit": "2026-12-02T06:40:50Z",
+                "license": "BSD-3-Clause",
+                "last_commit": "2027-01-01T18:56:07Z",
                 "open_issues": 19,
                 "owner": "digego",
                 "repo": "extempore",
-                "stars": 1468,
+                "stars": 1469,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -320,7 +320,7 @@
                 "open_issues": 28,
                 "owner": "tomhrr",
                 "repo": "dale",
-                "stars": 1051,
+                "stars": 1052,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -341,7 +341,7 @@
                 "open_issues": 26,
                 "owner": "kiselgra",
                 "repo": "c-mera",
-                "stars": 455,
+                "stars": 461,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -387,7 +387,7 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2025-04-26T15:17:18Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "Zelex",
                 "repo": "jo_clojure",
                 "stars": 154,
@@ -439,7 +439,7 @@
                 "id": 91280053,
                 "language": "C",
                 "license": "MPL-2.0",
-                "last_commit": "2026-12-01T00:56:05Z",
+                "last_commit": "2027-01-01T19:16:09Z",
                 "open_issues": 0,
                 "owner": "Toccata-Lang",
                 "repo": "toccata",
@@ -467,11 +467,11 @@
                 "id": 2899001,
                 "language": "C#",
                 "license": null,
-                "last_commit": "2026-11-17T05:39:24Z",
+                "last_commit": "2027-01-01T13:01:42Z",
                 "open_issues": 0,
                 "owner": "clojure",
                 "repo": "clojure-clr",
-                "stars": 1664,
+                "stars": 1668,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -488,7 +488,7 @@
                 "id": 526864367,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-08-01T08:05:43Z",
+                "last_commit": "2026-12-06T11:03:36Z",
                 "open_issues": 1,
                 "owner": "chr1st0scli",
                 "repo": "RainLisp",
@@ -526,11 +526,11 @@
                 "id": 332686695,
                 "language": "Clojure",
                 "license": null,
-                "last_commit": "2026-11-09T10:49:51Z",
-                "open_issues": 128,
+                "last_commit": "2026-12-11T14:27:30Z",
+                "open_issues": 130,
                 "owner": "Tensegritics",
                 "repo": "ClojureDart",
-                "stars": 1657,
+                "stars": 1660,
                 "topics": [
                   "clojure",
                   "dart",
@@ -564,7 +564,7 @@
                 "open_issues": 14,
                 "owner": "clojerl",
                 "repo": "clojerl",
-                "stars": 1720,
+                "stars": 1723,
                 "topics": [
                   "beam",
                   "clojure",
@@ -598,7 +598,7 @@
                 "open_issues": 8,
                 "owner": "glycerine",
                 "repo": "zygomys",
-                "stars": 1796,
+                "stars": 1799,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -615,11 +615,11 @@
                 "id": 340518175,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-12-02T15:12:02Z",
-                "open_issues": 185,
+                "last_commit": "2027-01-01T22:14:32Z",
+                "open_issues": 183,
                 "owner": "nooga",
                 "repo": "let-go",
-                "stars": 586,
+                "stars": 592,
                 "topics": [
                   "clojure",
                   "compiler",
@@ -695,11 +695,11 @@
                 "id": 140467278,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T07:11:25Z",
+                "last_commit": "2027-01-01T09:00:05Z",
                 "open_issues": 0,
                 "owner": "jlangch",
                 "repo": "venice",
-                "stars": 47,
+                "stars": 46,
                 "topics": [
                   "clojure",
                   "devops",
@@ -756,11 +756,11 @@
                 "id": 524398721,
                 "language": "Clojure",
                 "license": "EPL-1.0",
-                "last_commit": "2026-11-30T11:48:38Z",
-                "open_issues": 18,
+                "last_commit": "2026-12-22T19:07:57Z",
+                "open_issues": 16,
                 "owner": "squint-cljs",
                 "repo": "squint",
-                "stars": 939,
+                "stars": 938,
                 "topics": [
                   "clojure",
                   "clojurescript",
@@ -785,7 +785,7 @@
                 "open_issues": 83,
                 "owner": "racketscript",
                 "repo": "racketscript",
-                "stars": 739,
+                "stars": 741,
                 "topics": [
                   "compiler",
                   "javascript",
@@ -832,7 +832,7 @@
                 "open_issues": 21,
                 "owner": "anko",
                 "repo": "eslisp",
-                "stars": 539,
+                "stars": 540,
                 "topics": [
                   "compiler",
                   "javascript",
@@ -858,7 +858,7 @@
                 "open_issues": 4,
                 "owner": "cxxxr",
                 "repo": "valtan",
-                "stars": 276,
+                "stars": 278,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -963,7 +963,7 @@
                 "open_issues": 19,
                 "owner": "programming-nu",
                 "repo": "nu",
-                "stars": 2187,
+                "stars": 2189,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -1014,7 +1014,7 @@
                 "open_issues": 2,
                 "owner": "jaredly",
                 "repo": "myntax",
-                "stars": 52,
+                "stars": 53,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -1042,7 +1042,7 @@
                 "open_issues": 10,
                 "owner": "hylang",
                 "repo": "hy",
-                "stars": 5449,
+                "stars": 5450,
                 "topics": [
                   "compiler",
                   "hy",
@@ -1087,11 +1087,11 @@
                 "id": 133253047,
                 "language": "Python",
                 "license": "EPL-1.0",
-                "last_commit": "2026-11-24T03:29:05Z",
+                "last_commit": "2026-12-23T01:06:41Z",
                 "open_issues": 48,
                 "owner": "basilisp-lang",
                 "repo": "basilisp",
-                "stars": 485,
+                "stars": 489,
                 "topics": [
                   "clojure",
                   "lisp",
@@ -1116,7 +1116,7 @@
                 "open_issues": 31,
                 "owner": "gilch",
                 "repo": "hissp",
-                "stars": 451,
+                "stars": 455,
                 "topics": [
                   "ast",
                   "code-generation",
@@ -1192,11 +1192,11 @@
                 "id": 241949362,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-21T16:38:50Z",
-                "open_issues": 96,
+                "last_commit": "2026-12-29T16:38:41Z",
+                "open_issues": 106,
                 "owner": "mattwparas",
                 "repo": "steel",
-                "stars": 2667,
+                "stars": 2690,
                 "topics": [
                   "contracts",
                   "lisp",
@@ -1279,7 +1279,7 @@
                 "open_issues": 17,
                 "owner": "alandipert",
                 "repo": "gherkin",
-                "stars": 521,
+                "stars": 520,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -1300,7 +1300,7 @@
                 "open_issues": 1,
                 "owner": "chr15m",
                 "repo": "flk",
-                "stars": 508,
+                "stars": 509,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -1384,7 +1384,7 @@
                 "open_issues": 2,
                 "owner": "schism-lang",
                 "repo": "schism",
-                "stars": 221,
+                "stars": 222,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -1405,7 +1405,7 @@
                 "open_issues": 109,
                 "owner": "PollRobots",
                 "repo": "scheme",
-                "stars": 181,
+                "stars": 182,
                 "topics": [
                   "scheme",
                   "scheme-interpreter",
@@ -1481,11 +1481,11 @@
             "id": 82264830,
             "language": "Shell",
             "license": null,
-            "last_commit": "2026-08-12T13:43:17Z",
+            "last_commit": "2026-12-29T12:38:53Z",
             "open_issues": 2,
             "owner": "chr15m",
             "repo": "awesome-clojure-likes",
-            "stars": 269,
+            "stars": 270,
             "topics": []
           },
           "first_seen": "2026-08-28T06:22:46.935Z"
@@ -1532,7 +1532,7 @@
                 "open_issues": 80,
                 "owner": "masak",
                 "repo": "bel",
-                "stars": 27,
+                "stars": 28,
                 "topics": [
                   "interpreter",
                   "lisp",
@@ -1559,7 +1559,7 @@
                 "open_issues": 12,
                 "owner": "jeremyschlatter",
                 "repo": "chime",
-                "stars": 19,
+                "stars": 20,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:22:46.935Z"
@@ -1682,11 +1682,11 @@
                 "id": 152950119,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T14:26:21Z",
+                "last_commit": "2026-12-30T08:36:46Z",
                 "open_issues": 3,
                 "owner": "svenssonjoel",
                 "repo": "lispBM",
-                "stars": 163,
+                "stars": 168,
                 "topics": [
                   "chibios",
                   "concurrency",
@@ -1716,7 +1716,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T17:52:53.469Z",
+    "last_updated": "2027-01-02T02:56:11.510Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Lisp-flavored programming languages",
@@ -1725,10 +1725,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-06-25T16:32:15Z",
-      "open_issues": 8,
+      "open_issues": 11,
       "owner": "dundalek",
       "repo": "awesome-lisp-languages",
-      "stars": 890,
+      "stars": 892,
       "topics": [
         "awesome",
         "awesome-list",
